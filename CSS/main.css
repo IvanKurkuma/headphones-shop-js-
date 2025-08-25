@@ -1,0 +1,145 @@
+body{
+    background: rgb(28, 30, 30);
+    background: linear-gradient(17deg, rgb(14, 15, 15) 45%, rgb(43, 43, 42) 100%);
+    height: 100vh;
+    font-family: Bubble;
+}
+
+.header{
+    width: 100vw;
+    height: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+    color: white;
+}
+
+
+.active{
+    color: rgb(46, 139, 179);
+    pointer-events: none;
+}
+
+.slesh{
+    margin:0px 20px;
+
+}
+.button_str{
+    transition: opacity .2s;
+    font-family: Bold;
+}
+
+.button_str:hover{
+    cursor: pointer;
+    opacity: .7;
+}
+main{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+
+.anketa{
+    border: 1px solid rgb(194, 194, 194);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 300px;
+    background: rgba(191, 190, 180, 0.1);
+    color: white;
+}
+
+.img{
+    width: 230px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.name_good{
+    width: 200px;
+    text-align: center;
+}
+
+.price{
+    color: rgb(212, 100, 100);
+}
+
+.price::after{
+    content: '$';
+}
+
+.button_to_korsina{
+    border: none;
+    background: rgba(151, 143, 154, 0.5);
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: filter .3s;
+    color: white;
+}
+
+.button_to_korsina:hover{
+    filter: brightness(130%);
+    cursor: pointer;
+}
+
+.button_to_korsina:active{
+    background: rgb(162, 104, 216);
+}
+
+.korsina{
+    /* width: 200px;
+    height: 60px; */
+    display: flex;
+    align-items: center;
+}
+
+.korsina::after{
+    content: attr(data-content-count);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    border-radius:50% ;
+    background: rgb(224, 107, 107);
+    width: 18px;
+    height: 18px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    color: black;
+
+}
+
+.summa{
+    position: absolute;
+    right: 220px;
+    top: 10px;
+    background: rgba(33, 205, 145, 0.568);
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+
+.clear_cart{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 18px;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    background: rgba(120, 120, 177,.7);
+    transition: filter .2s;
+}
+
+.clear_cart:hover{
+    cursor: pointer;
+    filter: brightness(120%);
+}
+

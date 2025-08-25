@@ -1,0 +1,62 @@
+.div_cart{
+    color: white;
+    /* display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 20px; */
+}
+
+.one_good_of_cart{
+    display: grid;
+    grid-template-columns: 300px 100px 100px 40px 40px;
+    /* background: rgba(255, 255, 255, 0.082); */
+    border-radius: 7px;
+    height: 50px;
+    margin-top: 20px;
+}
+
+.cart_price{
+    justify-self: end;
+}
+
+.delete_one_tovar{
+    border: none;
+    border-radius: 5px;
+    background: rgba(179, 13, 13, 0.53);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    justify-self: end;
+    align-self: self-start;
+    transition: filter .2s;
+}
+.line{
+    width: 10px;
+    height: 3px;
+    background: white;
+}
+
+.add_one_tovar{
+    border: none;
+    border-radius: 5px;
+    background: rgba(179, 13, 13, 0.53);
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    justify-self: center;
+    align-self: self-start;
+    transition: filter .2s;
+}
+.tap:hover{
+    cursor: pointer;
+    filter: brightness(130%);
+}
+.tap:active{
+    filter: brightness(70%);
+}
